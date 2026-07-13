@@ -1,0 +1,1 @@
+const q=document.getElementById("q");q.oninput=()=>{let v=q.value.toLowerCase();document.querySelectorAll(".item").forEach(i=>i.style.display=i.dataset.name.toLowerCase().includes(v)?"block":"none")}
